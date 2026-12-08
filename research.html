@@ -135,9 +135,8 @@
             <p>
                 My overarching research interest is in developing
                 machine learning methods that enable intelligent
-                systems to efficiently <strong>explore, reason within,
-                and generalize across complex scientific design
-                spaces</strong>.
+                systems to efficiently <strong>explore, learn, optimize, and reason across complex scientific design
+                spaces</strong>. A central theme of my research is learning reusable optimization strategies that enable agents to discover high-performing scientific designs, generalize across previously unseen design problems, and reduce reliance on expensive objective evaluations.
             </p>
 
             <p>
@@ -156,19 +155,13 @@
                 <h2>
                     Reinforcement Learning and Neural Combinatorial Optimization
                 </h2>
+                    <em>
+                         Can we learn to solve complex optimization problems rather than designing problem-specific optimization algorithms?
+                    </em>
 
                 <p>
-                    I am interested in learning-based approaches to
-                    complex optimization problems involving large
-                    search spaces, sequential decision-making,
-                    and mixed discrete-continuous design variables.
-                </p>
-
-                <p>
-                    My current research investigates how neural agents
-                    can autonomously construct and optimize scientific
-                    designs through interaction with physics-based
-                    simulation environments.
+                    My current work focuses on learning-based approaches to optimization problems characterized by large combinatorial search spaces, sequential decision-making, and mixed discrete-continuous design variables.
+                    This involves developing neural agents capable of autonomously constructing and optimizing scientific designs through interaction with computational oracles and physics-based simulation environments.
                 </p>
 
             </section>
@@ -182,23 +175,19 @@
             <section>
 
                 <h2>
-                    Generalization, Transferability and Self-Improvement
+                    Generalization, Transferability and Self-Imitation Learning
                 </h2>
 
                 <p>
                     <em>
-                        How can learning agents generalize their
-                        acquired knowledge to previously unseen problems?
+                         Can optimization algorithms accumulate knowledge from previous search experiences and reuse it to solve new problems?
                     </em>
                 </p>
 
                 <p>
-                    I am interested in developing transferable neural
-                    representations, self-improvement strategies,
-                    and self-supervised learning methods that reduce
-                    dependence on problem-specific architectures,
-                    manually designed decision hierarchies,
-                    and extensive retraining.
+                    Rather than solving each optimization problem from scratch, I explore how agents can acquire transferable optimization strategies through experience and generalize them across design tasks.
+                    Key methodological directions include amortized optimization and iterative self-improvement, which involves learning from search trajectories. 
+                    The overarching goal is to reduce dependence on problem-specific architectures, manually designed decision hierarchies, extensive retraining.
                 </p>
 
             </section>
@@ -222,12 +211,11 @@
                     </p>
 
                     <p>
-                        I am interested in developing generative machine learning
-                        and optimization methods for protein and molecular design.
+                        I currently investigate generative models not only as distribution learners but also as optimizers of molecular structures and biological sequences.
                         In particular, I am interested in exploring how domain-specific
                         knowledge, property-guided generation, and learning-based
                         optimization can be integrated to efficiently navigate
-                        complex molecular design spaces.
+                        complex design spaces, particularly when access to reliable property evaluations is limited.
                     </p>
 
                 </section>
@@ -238,25 +226,34 @@
                  Reasoning and Scientific Design
                  ====================================== -->
 
-            <section>
-
-                <h2>
-                    Reasoning in Large Language Models and Scientific Design
-                </h2>
+                <h1>
+                    Emerging Research Directions
+                </h1>
 
                 <p>
-                    An emerging research interest of mine is reasoning
-                    within large language models, particularly
-                    chain-of-thought reasoning and its potential
-                    applications beyond natural language.
+                    Building on my current research, I aim to explore two complementary directions that extend the capabilities of learning-based optimization systems.
                 </p>
 
+          <section>
+               <h2>Reasoning and Planning for Scientific Design</h2>
+               <em>
+                    Can learned reasoning and planning improve scientific optimization beyond direct candidate generation?
+               </em>
                 <p>
-                    I am interested in exploring whether structured
-                    reasoning, iterative refinement, and intermediate
-                    decision-making can be incorporated into generative
-                    frameworks for protein and molecular design,
-                    enabling more informed scientific design decisions.
+                    A promising direction is the integration of chain-of-thought reasoning, latent reasoning, structured search, and intermediate decision-making into generative optimization frameworks.
+                     The objective is to investigate how models can decompose complex scientific design problems, formulate design hypotheses, propose scientifically informed modifications, and iteratively refine candidates based on oracle feedback.
+                </p>
+
+            </section>
+
+                    <section>
+               <h2>Learning-Based Multi-Objective Optimization</h2>
+               <em>
+                    Can generative models learn reusable strategies for navigating competing design objectives?
+               </em>
+                <p>
+                     An important extension of my current work is to investigate how optimization methods can accommodate multiple, potentially conflicting objectives.
+                     Potential methodological directions include preference-conditioned generation, Pareto-aware reinforcement learning, and transferable optimization strategies that adapt to different objective trade-offs without requiring extensive retraining.
                 </p>
 
             </section>
